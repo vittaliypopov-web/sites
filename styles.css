@@ -22,9 +22,12 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: hidden;
 }
 
 body {
+  width: 100%;
+  overflow-x: hidden;
   margin: 0;
   color: var(--paper);
   background:
@@ -81,7 +84,7 @@ h3 {
   top: 0;
   z-index: 10;
   display: grid;
-  grid-template-columns: auto 1fr auto;
+  grid-template-columns: auto minmax(0, 1fr) max-content;
   align-items: center;
   gap: 1.5rem;
   padding: 1rem clamp(1rem, 4vw, 3.5rem);
@@ -118,6 +121,7 @@ h3 {
 }
 
 .nav-links {
+  min-width: 0;
   justify-content: center;
   gap: clamp(1rem, 3vw, 2.25rem);
   font-size: 0.92rem;
@@ -137,6 +141,8 @@ h3 {
 }
 
 .header-cta {
+  max-width: 100%;
+  white-space: nowrap;
   border: 1px solid var(--line);
   padding: 0.65rem 0.95rem;
   font-family: var(--mono);
@@ -147,8 +153,8 @@ h3 {
 .hero {
   min-height: calc(88svh - 74px);
   display: grid;
-  grid-template-columns: minmax(0, 0.9fr) minmax(340px, 1.1fr);
-  gap: clamp(2rem, 5vw, 5rem);
+  grid-template-columns: minmax(0, 0.92fr) minmax(360px, 1.08fr);
+  gap: clamp(1.5rem, 4vw, 4.5rem);
   align-items: center;
   padding: clamp(2rem, 5vw, 5rem) clamp(1rem, 5vw, 5rem) 2rem;
 }
@@ -182,16 +188,17 @@ h2 {
   font-weight: 400;
   line-height: 0.95;
   text-transform: uppercase;
+  overflow-wrap: anywhere;
 }
 
 h1 {
   max-width: 11ch;
-  font-size: clamp(4.2rem, 13vw, 10.5rem);
+  font-size: clamp(3.8rem, 9.5vw, 8.8rem);
 }
 
 h2 {
   max-width: 13ch;
-  font-size: clamp(2.8rem, 8vw, 6.7rem);
+  font-size: clamp(2.55rem, 6.5vw, 5.4rem);
 }
 
 h3 {
@@ -238,6 +245,7 @@ h3 {
 
 .command-wall {
   position: relative;
+  min-width: 0;
   min-height: 560px;
   border: 1px solid var(--line);
   background:
@@ -389,6 +397,7 @@ pre {
 }
 
 .ticker-band {
+  max-width: 100vw;
   overflow: hidden;
   border-block: 1px solid var(--line);
   background: var(--paper);
@@ -397,6 +406,7 @@ pre {
 
 .ticker-track {
   display: flex;
+  min-width: max-content;
   width: max-content;
   gap: 2rem;
   padding: 0.9rem 0;
@@ -557,7 +567,7 @@ pre {
 
 .launch {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(260px, 0.7fr) auto;
+  grid-template-columns: minmax(0, 0.8fr) minmax(260px, 0.75fr) minmax(220px, auto);
   gap: clamp(1.5rem, 4vw, 3rem);
   align-items: center;
   margin: clamp(1rem, 5vw, 5rem);
@@ -567,7 +577,13 @@ pre {
 }
 
 .launch h2 {
-  max-width: 9ch;
+  max-width: 10ch;
+}
+
+.launch-actions {
+  display: grid;
+  gap: 0.7rem;
+  min-width: 0;
 }
 
 .site-footer {
@@ -618,6 +634,7 @@ pre {
   .hero {
     grid-template-columns: 1fr;
     min-height: auto;
+    padding-inline: clamp(1rem, 4vw, 2rem);
   }
 
   .command-wall {
@@ -653,11 +670,26 @@ pre {
   }
 
   h1 {
-    font-size: clamp(3.2rem, 17vw, 5rem);
+    font-size: clamp(3rem, 15vw, 4.5rem);
   }
 
   h2 {
-    font-size: clamp(2.3rem, 14vw, 4rem);
+    font-size: clamp(2.15rem, 12vw, 3.45rem);
+    max-width: 100%;
+  }
+
+  .section-kicker {
+    font-size: 0.74rem;
+  }
+
+  .section-kicker::before {
+    width: 1.6rem;
+  }
+
+  .button {
+    width: 100%;
+    min-width: 0;
+    text-align: center;
   }
 
   .wall-grid,
@@ -686,5 +718,38 @@ pre {
 
   .site-footer {
     flex-direction: column;
+  }
+}
+
+@media (min-width: 981px) and (max-width: 1180px) {
+  .site-header {
+    gap: 1rem;
+    padding-inline: 1.25rem;
+  }
+
+  .nav-links {
+    gap: 1rem;
+    font-size: 0.84rem;
+  }
+
+  .hero {
+    grid-template-columns: minmax(0, 0.82fr) minmax(390px, 1fr);
+    padding-inline: 1.5rem;
+  }
+
+  h1 {
+    font-size: clamp(3.65rem, 8.2vw, 6.4rem);
+  }
+
+  .command-wall {
+    min-height: 500px;
+  }
+
+  .terminal-panel,
+  .diff-panel,
+  .task-panel,
+  .signal-panel {
+    min-height: 160px;
+    padding: 0.85rem;
   }
 }
