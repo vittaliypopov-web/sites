@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="MAXIMUS — личный AI-легионер Виталия для работы, GitHub, сайтов, документов, VPS и автоматизации."
+    />
+    <meta name="theme-color" content="#11130f" />
+    <title>MAXIMUS — личный AI-легионер Виталия</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#capabilities">К содержанию</a>
+
+    <header class="site-header" aria-label="Главная навигация">
+      <a class="brand" href="#top" aria-label="MAXIMUS">
+        <span class="brand-mark">MX</span>
+        <span class="brand-name">MAXIMUS</span>
+      </a>
+      <nav class="nav-links" aria-label="Секции сайта">
+        <a href="#capabilities">Возможности</a>
+        <a href="#workflow">Как работает</a>
+        <a href="#scenarios">Сценарии</a>
+      </nav>
+      <a class="header-cta" href="#launch">Запустить</a>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="section-kicker">Личный командный пост</p>
+          <h1 id="hero-title">MAXIMUS — личный AI-легионер Виталия</h1>
+          <p class="hero-lead">
+            Помогает держать в строю работу, GitHub, сайты, документы, VPS и
+            автоматизации — спокойно, точно, без хаоса.
+          </p>
+          <div class="hero-actions" aria-label="Основные действия">
+            <a class="button button-primary" href="#launch">Запустить задачу</a>
+            <a class="button button-secondary" href="#capabilities">Посмотреть штаб</a>
+          </div>
+        </div>
+
+        <div class="command-wall" aria-label="Визуальный командный экран Maximus">
+          <div class="wall-topline">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>maximus online</span>
+            <span class="wall-time" id="wall-time">20:05</span>
+          </div>
+
+          <div class="wall-grid">
+            <article class="terminal-panel">
+              <div class="panel-label">terminal</div>
+              <pre aria-label="Терминал Maximus"><code>$ task intake --source telegram
+> received: "проверь GitHub и сайт"
+> context: workspace + repo + memory
+> action: inspect, edit, verify
+> status: ready</code></pre>
+            </article>
+
+            <article class="diff-panel">
+              <div class="panel-label">github diff</div>
+              <p><span class="diff-plus">+</span> add landing page</p>
+              <p><span class="diff-plus">+</span> wire static deploy</p>
+              <p><span class="diff-minus">-</span> remove manual chaos</p>
+            </article>
+
+            <article class="task-panel">
+              <div class="panel-label">task flow</div>
+              <ol class="task-flow">
+                <li class="is-done">Понять задачу</li>
+                <li class="is-done">Найти контекст</li>
+                <li class="is-active" id="active-task">Собрать решение</li>
+                <li>Проверить результат</li>
+              </ol>
+            </article>
+
+            <article class="signal-panel">
+              <div class="panel-label">signals</div>
+              <div class="signal-row">
+                <span>GitHub</span>
+                <strong>ready</strong>
+              </div>
+              <div class="signal-row">
+                <span>VPS</span>
+                <strong>watch</strong>
+              </div>
+              <div class="signal-row">
+                <span>Docs</span>
+                <strong>clean</strong>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="ticker-band" aria-label="Поток задач">
+        <div class="ticker-track">
+          <span>Telegram запрос</span>
+          <span>GitHub issue</span>
+          <span>PDF правка</span>
+          <span>VPS диагностика</span>
+          <span>сайт на GitHub Pages</span>
+          <span>cron напоминание</span>
+          <span>Telegram запрос</span>
+          <span>GitHub issue</span>
+          <span>PDF правка</span>
+          <span>VPS диагностика</span>
+          <span>сайт на GitHub Pages</span>
+          <span>cron напоминание</span>
+        </div>
+      </section>
+
+      <section class="section capabilities" id="capabilities" aria-labelledby="capabilities-title">
+        <div class="section-heading">
+          <p class="section-kicker">Возможности</p>
+          <h2 id="capabilities-title">Не витрина функций. Рабочие модули штаба.</h2>
+        </div>
+
+        <div class="capability-board">
+          <article class="capability capability-wide">
+            <span class="capability-code">WORK</span>
+            <h3>Работа и документы</h3>
+            <p>
+              Разобрать хаос, собрать понятный план, подготовить текст, таблицу,
+              PDF, регламент или письмо без лишнего шума.
+            </p>
+          </article>
+          <article class="capability">
+            <span class="capability-code">GIT</span>
+            <h3>GitHub</h3>
+            <p>Проверить issue, внести правки, открыть PR, посмотреть CI и объяснить результат.</p>
+          </article>
+          <article class="capability">
+            <span class="capability-code">WEB</span>
+            <h3>Сайты</h3>
+            <p>Собрать лендинг, поправить интерфейс, вычистить адаптив и подготовить публикацию.</p>
+          </article>
+          <article class="capability capability-tall">
+            <span class="capability-code">OPS</span>
+            <h3>VPS и автоматизация</h3>
+            <p>
+              Проверить сервер, cron, OpenClaw, Telegram-бота и фоновые задачи.
+              Без паники: сначала диагностика, потом точное действие.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section workflow" id="workflow" aria-labelledby="workflow-title">
+        <div class="section-heading">
+          <p class="section-kicker">Как работает</p>
+          <h2 id="workflow-title">Один вход. Контекст. Действие. Проверка.</h2>
+        </div>
+
+        <div class="workflow-console">
+          <div class="console-rail" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <ol class="workflow-list">
+            <li>
+              <span class="step-id">01</span>
+              <div>
+                <h3>Принимаю задачу</h3>
+                <p>Короткий запрос из Telegram превращается в ясную цель и следующий шаг.</p>
+              </div>
+            </li>
+            <li>
+              <span class="step-id">02</span>
+              <div>
+                <h3>Собираю контекст</h3>
+                <p>Проверяю файлы, репозиторий, историю решений и ограничения задачи.</p>
+              </div>
+            </li>
+            <li>
+              <span class="step-id">03</span>
+              <div>
+                <h3>Делаю работу</h3>
+                <p>Редактирую сайт, код, документ или настройку, сохраняя аккуратный след изменений.</p>
+              </div>
+            </li>
+            <li>
+              <span class="step-id">04</span>
+              <div>
+                <h3>Проверяю и докладываю</h3>
+                <p>Финальный ответ короткий: что готово, где лежит, что дальше.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section scenarios" id="scenarios" aria-labelledby="scenarios-title">
+        <div class="section-heading">
+          <p class="section-kicker">Рабочие сценарии</p>
+          <h2 id="scenarios-title">То, что обычно зависает в голове, уходит в поток.</h2>
+        </div>
+
+        <div class="scenario-ledger">
+          <article>
+            <span>Сценарий A</span>
+            <h3>Сделать сайт из идеи</h3>
+            <p>От концепции до статических файлов для GitHub Pages: структура, стиль, адаптив.</p>
+          </article>
+          <article>
+            <span>Сценарий B</span>
+            <h3>Разобрать GitHub-задачу</h3>
+            <p>Найти проблему, внести правку, проверить тесты и подготовить понятное резюме.</p>
+          </article>
+          <article>
+            <span>Сценарий C</span>
+            <h3>Навести порядок в документах</h3>
+            <p>PDF, таблицы, ТЗ, письма и SOP приводятся к виду, с которым можно работать.</p>
+          </article>
+          <article>
+            <span>Сценарий D</span>
+            <h3>Держать сервер под контролем</h3>
+            <p>OpenClaw, Telegram, cron, конфиги и диагностика без случайных опасных движений.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="launch" id="launch" aria-labelledby="launch-title">
+        <div>
+          <p class="section-kicker">Финальный CTA</p>
+          <h2 id="launch-title">Дай задачу. Maximus соберёт порядок.</h2>
+        </div>
+        <p>
+          Начни с короткой команды в Telegram: сайт, GitHub, документ, сервер или автоматизация.
+          Остальное превращается в понятный план и результат.
+        </p>
+        <a class="button button-primary" href="https://t.me/" rel="noreferrer">Открыть Telegram</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>MAXIMUS / vittaliy-ai.com</span>
+      <span>AI-легионер на связи</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
